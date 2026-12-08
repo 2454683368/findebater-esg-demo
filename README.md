@@ -2,9 +2,9 @@
 
 **欧盟 CBAM 合规筛查与多智能体分析平台** 的离线交互演示。
 
-🔗 在线体验：https://findebater-esg-demo.vercel.app
+🔗 在线体验：https://kind-mushroom-0c5db6f00.8.azurestaticapps.net
 
-[![界面截图](docs/screenshot.png)](https://findebater-esg-demo.vercel.app)
+[![界面截图](docs/screenshot.png)](https://kind-mushroom-0c5db6f00.8.azurestaticapps.net)
 
 ## 这是什么
 针对碳合规材料复杂、结论难追溯的痛点，智绿审把流程拆成：资料接入 → 参数确认 → 六阶段多智能体分析 → 原文页码核验 → 情景比较 → 导出。
